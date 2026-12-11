@@ -27,6 +27,24 @@ Imagine that mObywatel is a large building complex. We were supposed to learn th
 | [organize_files.py](organize_files.py) | Ran in the same directory as the files from the script above, it creates a directory tree |
 | [clean_line_numbers.py](clean_line_numbers.py) | Cleaning line numbers from the code |
 
+## Running the Android preview
+
+The repository does not contain the full application or complete Android dependencies, but it includes a minimal component preview from the `Android` directory.
+
+In Android Studio 2025.1 or newer:
+
+1. Open the repository directory as a project.
+2. Install JDK 17 and Android SDK API 35.
+3. Run the `app` configuration on an emulator or an Android 6.0+ device.
+
+From a terminal, after configuring JDK and SDK:
+
+```sh
+./gradlew assembleDebug
+```
+
+The APK is created at `app/build/outputs/apk/debug/app-debug.apk`.
+
 
 ## Media publications
 ### Ministry of Digital Affairs published mObywatel's source code [pl]

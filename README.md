@@ -29,6 +29,24 @@ Wyobraźmy sobie, że mObywatel jest wielkim kompleksem budowli, mieliśmy pozna
 | [organize_files.py](organize_files.py)                       | Umieszczony w tym samym katalogu co pliki ze skryptu powyżej tworzy drzewo katalogów |
 | [clean_line_numbers.py](clean_line_numbers.py)               | Sprzątanie numerów linii z kodu                                                      |
 
+## Uruchomienie podglądu Android
+
+Repozytorium nie zawiera pełnej aplikacji ani kompletnych zależności Android, ale zawiera minimalny podgląd komponentów z katalogu `Android`.
+
+W Android Studio 2025.1 lub nowszym:
+
+1. Otwórz katalog repozytorium jako projekt.
+2. Zainstaluj JDK 17 i Android SDK API 35.
+3. Uruchom konfigurację `app` na emulatorze lub telefonie z Androidem 6.0+.
+
+Z terminala, po skonfigurowaniu JDK i SDK:
+
+```sh
+./gradlew assembleDebug
+```
+
+Plik APK powstanie w `app/build/outputs/apk/debug/app-debug.apk`.
+
 
 ## Publikacje medialne
 ### Ministerstwo Cyfryzacji opublikowało kod źródłowy mObywatela
